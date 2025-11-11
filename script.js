@@ -42,7 +42,7 @@ const teamMembers = [
 
 
 //modifica:  iniziamo come abbiamo visto oggi nel prendere l'elemento che ci serve dall'html
-const teamContainer = document.querySelector(".team-container")
+const teamContainer = document.getElementById("team-container")
 console.log(teamContainer)
 
 //creiamo una variabile d'appoggio altrimenti la card viene stampata 6 volte
@@ -50,18 +50,19 @@ let resultcard = ""//variabile d'appoggio
 for (let i = 0; i < teamMembers.length; i++) {
     const member = teamMembers[i]
     const { name, role, img, email } = member//destrutturizzazione
-    const card = `    
-        <div class="">
-            <div class="">
-              <img src="${img}" alt="${name}">
+    const card = `
+    <div class="col mt-3">
+         <div class= "card team-card h100">
+                <img class = "card-img-top" src="${img}" alt="${name}">
+            
+            <div class="card-body d-flex flex-column">
+                <h3 class = "card-title">${name}</h3>
+                <p class = "card-subtitle">${role}</p>
+                <a href="" class = "card-email">${email}</a>
             </div>
-            <div class = "">
-              <h3>${name}</h3>
-              <p>${role}</p>
-              <p>${email}</p>
-            </div>
-       </div>     
-`
+        </div>
+    </div>
+    `
     resultcard += card
     console.log(resultcard)
 }

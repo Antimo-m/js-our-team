@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+}
+
+body{
+    background-color: #f8eeea;
+}
+
+.team-card{
+  border-radius: 12px;
+  overflow: hidden;
+  border: none;
+  transition: all 0,3 ease;
+  height: 100%;
+  background-color: grey;
+  margin-left: 10px;
+  max-width: 300px;
+  
+}
+
+
+.team-card:hover{
+    transform: translateY(-10px);
+}
+
+.team-card img{
+   height: auto;
+   width: 100%;
+   object-fit: contain;
+}
+
+
+.card-title{
+    font-size: 1.25rem;
+    color: black}
+
+.card-subtitle{
+    color: red;
+    
+}
+
+.card-email{
+    color: white;
+    font-size: 0.9rem;
+        text-decoration: none;
+    
+}
